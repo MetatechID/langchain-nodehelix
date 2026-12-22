@@ -1,13 +1,13 @@
 [project]
 name = "langchain-nodehelix"
-version = "0.1.0"
-description = "LangChain chat model for DeepSeek, GLM and Seed through the NodeHelix API"
+version = "0.1.1"
+description = "Use DeepSeek, GLM and Seed chat models in LangChain with one NodeHelix API key: streaming, tools and structured output"
 readme = "README.md"
 authors = [{name = "NodeHelix by Metatech", email = "contact@nodehelix.io"}]
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
-keywords = ["langchain", "llm", "nodehelix", "deepseek", "glm", "openai-compatible"]
+keywords = ["langchain", "llm", "nodehelix", "deepseek", "deepseek-v4", "glm", "chat-model", "tool-calling", "structured-output", "ai-agents", "openai-compatible"]
 dependencies = [
     "langchain-core>=1.9.4,<2",
     "langchain-openai>=1.8.11,<2",
@@ -17,7 +17,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://nodehelix.io"
-Documentation = "https://nodehelix.io/docs"
+Documentation = "https://nodehelix.io/lp/langchain-deepseek"
 Repository = "https://github.com/MetatechID/langchain-nodehelix"
 Issues = "https://github.com/MetatechID/langchain-nodehelix/issues"
 Changelog = "https://github.com/MetatechID/langchain-nodehelix/blob/main/CHANGELOG.md"

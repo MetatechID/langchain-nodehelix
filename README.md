@@ -2,6 +2,8 @@
 
 [LangChain](https://docs.langchain.com) chat model for DeepSeek, GLM and Seed through [NodeHelix](https://nodehelix.io/?utm_source=pypi&utm_medium=package). NodeHelix by Metatech is an OpenAI-compatible AI API, paid per use with no subscription.
 
+Step-by-step guide: [Use DeepSeek in LangChain](https://nodehelix.io/lp/langchain-deepseek?utm_source=pypi&utm_medium=package).
+
 ## Setup
 
 ```bash
